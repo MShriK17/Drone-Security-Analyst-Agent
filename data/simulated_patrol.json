@@ -1,0 +1,122 @@
+[
+  {
+    "frame_id": "FRM-001",
+    "timestamp": "2026-12-23T07:15:00",
+    "telemetry": {
+      "zone": "main_gate",
+      "lat": 37.77491,
+      "lon": -122.41942,
+      "altitude_m": 15.0,
+      "battery_pct": 94.0
+    },
+    "frame_description": "White delivery van paused outside the main gate, driver briefly drops off a cardboard parcel at the gatehouse locker and drives away southbound."
+  },
+  {
+    "frame_id": "FRM-002",
+    "timestamp": "2026-12-23T08:30:00",
+    "telemetry": {
+      "zone": "garage",
+      "lat": 37.77512,
+      "lon": -122.41918,
+      "altitude_m": 12.5,
+      "battery_pct": 86.0
+    },
+    "frame_description": "Blue Ford F150 pickup truck pulls into the garage driveway, parks briefly near bay 2, and a driver unloads a toolbox before departing."
+  },
+  {
+    "frame_id": "FRM-003",
+    "timestamp": "2026-12-23T10:05:00",
+    "telemetry": {
+      "zone": "north_lawn",
+      "lat": 37.77541,
+      "lon": -122.41955,
+      "altitude_m": 18.0,
+      "battery_pct": 78.0
+    },
+    "frame_description": "Small brown stray dog trots across the north lawn near the hedge line, sniffs around a garden bed, and exits toward the street."
+  },
+  {
+    "frame_id": "FRM-004",
+    "timestamp": "2026-12-23T12:00:00",
+    "telemetry": {
+      "zone": "garage",
+      "lat": 37.77511,
+      "lon": -122.41916,
+      "altitude_m": 12.0,
+      "battery_pct": 92.0
+    },
+    "frame_description": "Blue Ford F150 pickup truck returns to the garage apron for a second visit today, parking outside the closed rolling shutter door for several minutes."
+  },
+  {
+    "frame_id": "FRM-005",
+    "timestamp": "2026-12-23T15:40:00",
+    "telemetry": {
+      "zone": "west_perimeter",
+      "lat": 37.77502,
+      "lon": -122.41995,
+      "altitude_m": 20.0,
+      "battery_pct": 84.0
+    },
+    "frame_description": "Two maintenance workers in high-visibility yellow vests and hard hats trim low branches and inspect the irrigation valve along the west perimeter fence."
+  },
+  {
+    "frame_id": "FRM-006",
+    "timestamp": "2026-12-23T19:20:00",
+    "telemetry": {
+      "zone": "south_driveway",
+      "lat": 37.77478,
+      "lon": -122.41931,
+      "altitude_m": 16.5,
+      "battery_pct": 96.0
+    },
+    "frame_description": "Routine dusk sweep over the south driveway; exterior floodlights have turned on, no vehicles or pedestrians present, all gates appear securely closed."
+  },
+  {
+    "frame_id": "FRM-007",
+    "timestamp": "2026-12-23T23:55:00",
+    "telemetry": {
+      "zone": "main_gate",
+      "lat": 37.7749,
+      "lon": -122.41943,
+      "altitude_m": 14.0,
+      "battery_pct": 42.0
+    },
+    "frame_description": "Unknown person in a dark hoodie approaches the main gate on foot after hours, pauses beneath the security camera, and looks around the driveway."
+  },
+  {
+    "frame_id": "FRM-008",
+    "timestamp": "2026-12-24T00:01:00",
+    "telemetry": {
+      "zone": "main_gate",
+      "lat": 37.77491,
+      "lon": -122.41941,
+      "altitude_m": 11.0,
+      "battery_pct": 35.0
+    },
+    "frame_description": "Same person in a dark hoodie is still loitering at the main gate six minutes later, reaching through the bars and repeatedly testing the pedestrian latch."
+  },
+  {
+    "frame_id": "FRM-009",
+    "timestamp": "2026-12-24T00:06:00",
+    "telemetry": {
+      "zone": "east_perimeter",
+      "lat": 37.77519,
+      "lon": -122.41874,
+      "altitude_m": 13.0,
+      "battery_pct": 26.0
+    },
+    "frame_description": "Person in a dark hoodie moves rapidly along the east perimeter fence carrying a bright flashlight, sweeping the beam across ground-floor windows."
+  },
+  {
+    "frame_id": "FRM-010",
+    "timestamp": "2026-12-24T00:12:00",
+    "telemetry": {
+      "zone": "dock",
+      "lat": 37.77505,
+      "lon": -122.41935,
+      "altitude_m": 4.5,
+      "battery_pct": 18.0
+    },
+    "frame_description": "Drone aborting active perimeter tracking and descending toward the rooftop charging dock on automated low-battery return-to-home with 18% remaining."
+  }
+]
